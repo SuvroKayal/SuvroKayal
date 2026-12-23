@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SuvroKayal — GitHub Profile Cards Preview</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050708;
+      --panel: #0d1316;
+      --border: #243a37;
+      --text: #f2f0e9;
+      --muted: #a5a99a;
+      --accent: #b9f12f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 18px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    header {
+      max-width: 1280px;
+      margin: 0 auto 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0;
+      font-size: 16px;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+    .subtitle {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    button {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font: inherit;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    button.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .canvas {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+    .stack-section {
+      margin-bottom: 48px;
+    }
+    .section-tag {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    .readme-frame {
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .readme-frame.dark {
+      background: #0d1117;
+    }
+    .readme-frame.light {
+      background: #f6f8fa;
+      border-color: #d0d7de;
+    }
+    .full {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .row-2 {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .half {
+      display: block;
+      width: 49%;
+      height: auto;
+    }
+    .row-links {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .link-btn {
+      display: block;
+      width: 23%;
+      min-width: 220px;
+      text-decoration: none;
+    }
+    .link-btn img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    @media (max-width: 720px) {
+      .half { width: 100%; }
+      .link-btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>SUVRO KAYAL // PROFILE CARDS PREVIEW</h1>
+      <div class="subtitle">Electric Intelligence × Midnight Architect — 1280px GitHub README width</div>
+    </div>
+    <div class="controls">
+      <button id="btn-both" class="active" type="button">Both Themes</button>
+      <button id="btn-dark" type="button">Dark Only</button>
+      <button id="btn-light" type="button">Light Only</button>
+    </div>
+  </header>
+
+  <main class="canvas">
+    <section id="sec-dark" class="stack-section">
+      <div class="section-tag">Dark Mode — #080808 / #B9F12F / #F2F0E9 (with neon glow filter)</div>
+      <div class="readme-frame dark" id="mount-dark"></div>
+    </section>
+
+    <section id="sec-light" class="stack-section">
+      <div class="section-tag">Light Mode — #0B3048 / #F2F0E9 / #B9F12F (clean strokes, no neon glow)</div>
+      <div class="readme-frame light" id="mount-light"></div>
+    </section>
+  </main>
+
+  <script>
+    function renderStack(mountId, theme) {
+      const mount = document.getElementById(mountId);
+      const base = '/profile/cards';
+      mount.innerHTML = [
+        `<img class="full" src="${base}/header-${theme}.svg" alt="Suvro Kayal identity header (${theme})" />`,
+        `<img class="full" src="${base}/about-${theme}.svg" alt="About Suvro Kayal (${theme})" />`,
+        `<img class="full" src="${base}/stack-${theme}.svg" alt="Technology stack (${theme})" />`,
+        `<div class="row-2">` +
+          `<img class="half" src="${base}/stats-${theme}.svg" alt="GitHub stats (${theme})" />` +
+          `<img class="half" src="${base}/languages-${theme}.svg" alt="Languages distribution (${theme})" />` +
+        `</div>`,
+        `<img class="full" src="${base}/contributions-${theme}.svg" alt="Contribution graph (${theme})" />`,
+        `<img class="full" src="${base}/exploring-${theme}.svg" alt="Currently exploring (${theme})" />`,
+        `<img class="full" src="${base}/beyond-${theme}.svg" alt="Beyond code (${theme})" />`,
+        `<div class="row-links">` +
+          `<a class="link-btn" href="https://github.com/SuvroKayal" target="_blank" rel="noreferrer">` +
+            `<img src="${base}/links-${theme}.svg" alt="GitHub link (${theme})" />` +
+          `</a>` +
+        `</div>`,
+        `<img class="full" src="${base}/footer-${theme}.svg" alt="Footer (${theme})" />`
+      ].join('');
+    }
+
+    renderStack('mount-dark', 'dark');
+    renderStack('mount-light', 'light');
+
+    const secDark = document.getElementById('sec-dark');
+    const secLight = document.getElementById('sec-light');
+    const btns = {
+      both: document.getElementById('btn-both'),
+      dark: document.getElementById('btn-dark'),
+      light: document.getElementById('btn-light')
+    };
+
+    function setMode(mode) {
+      Object.values(btns).forEach((b) => b.classList.remove('active'));
+      btns[mode].classList.add('active');
+      secDark.style.display = mode === 'light' ? 'none' : 'block';
+      secLight.style.display = mode === 'dark' ? 'none' : 'block';
+    }
+
+    btns.both.addEventListener('click', () => setMode('both'));
+    btns.dark.addEventListener('click', () => setMode('dark'));
+    btns.light.addEventListener('click', () => setMode('light'));
+  </script>
+</body>
+</html>

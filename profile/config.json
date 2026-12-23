@@ -1,0 +1,216 @@
+{
+  "username": "SuvroKayal",
+  "profileUrl": "https://github.com/SuvroKayal",
+  "fullName": "SUVRO KAYAL",
+  "role": "Aspiring AI Engineer | Building Intelligent Systems",
+  "location": "West Bengal, India",
+  "tagline": "Still Learning. Always Building. Never Settling.",
+  "philosophy": "Driven by Curiosity. Devoted to Engineering.",
+  "footer": {
+    "line": "Thanks for stopping by.",
+    "refreshNote": "It refreshes every day."
+  },
+  "portrait": {
+    "path": "assets/portrait.png",
+    "fallbackPath": "profile/portrait.png",
+    "traceWidth": 360,
+    "featureThreshold": 0.36,
+    "lipDeltaThreshold": 0.30,
+    "drawDurationSec": 4.0
+  },
+  "about": {
+    "heading": "ABOUT ME",
+    "paragraphs": [
+      "Engineering student working toward becoming an AI engineer, focused on artificial intelligence, machine learning, and intelligent systems.",
+      "Drawn to practical engineering that makes technology simpler and more accessible, guided by a curious and analytical mindset.",
+      "Committed to steady, hands-on learning — building things that work, understanding why they work, and refining them over time."
+    ],
+    "timeline": []
+  },
+  "currentlyExploring": {
+    "heading": "CURRENTLY EXPLORING",
+    "items": [
+      {
+        "title": "Artificial Intelligence & ML Foundations",
+        "detail": "Building intuition across core learning algorithms, neural architectures, and model evaluation."
+      },
+      {
+        "title": "Intelligent Systems Engineering",
+        "detail": "Connecting models, APIs, and clean interfaces into dependable software systems."
+      },
+      {
+        "title": "Accessible Developer & User Tools",
+        "detail": "Exploring how thoughtful systems design makes technical tools easier for everyone to use."
+      }
+    ]
+  },
+  "beyondCode": {
+    "heading": "BEYOND CODE",
+    "items": [
+      {
+        "label": "Mindset",
+        "text": "Curious, analytical, and philosophical — questioning assumptions before writing code."
+      },
+      {
+        "label": "Philosophy",
+        "text": "Driven by Curiosity. Devoted to Engineering."
+      },
+      {
+        "label": "Craft",
+        "text": "Still Learning. Always Building. Never Settling."
+      }
+    ]
+  },
+  "techStack": {
+    "heading": "TECH STACK",
+    "subheading": "Technologies I work with and explore",
+    "groups": [
+      {
+        "name": "Languages",
+        "items": [
+          { "name": "C", "slug": "c" },
+          { "name": "C++", "slug": "cplusplus" },
+          { "name": "Python", "slug": "python" },
+          { "name": "JavaScript", "slug": "javascript" },
+          { "name": "TypeScript", "slug": "typescript" }
+        ]
+      },
+      {
+        "name": "Web Development",
+        "items": [
+          { "name": "HTML", "slug": "html5" },
+          { "name": "CSS", "slug": "css" },
+          { "name": "React", "slug": "react" },
+          { "name": "Node.js", "slug": "nodedotjs" }
+        ]
+      },
+      {
+        "name": "AI & Machine Learning",
+        "items": [
+          { "name": "TensorFlow", "slug": "tensorflow" },
+          { "name": "PyTorch", "slug": "pytorch" }
+        ]
+      },
+      {
+        "name": "Databases & Backend",
+        "items": [
+          { "name": "MongoDB", "slug": "mongodb" },
+          { "name": "Firebase", "slug": "firebase" },
+          { "name": "MySQL", "slug": "mysql" }
+        ]
+      },
+      {
+        "name": "Development Tools",
+        "items": [
+          { "name": "Git", "slug": "git" },
+          { "name": "GitHub", "slug": "github" }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "LUMEN",
+      "description": "",
+      "language": "",
+      "url": "",
+      "status": "",
+      "verified": false
+    },
+    {
+      "name": "WebStudio",
+      "description": "",
+      "language": "",
+      "url": "",
+      "status": "",
+      "verified": false
+    },
+    {
+      "name": "SPARTAN ARENA GYM",
+      "description": "",
+      "language": "",
+      "url": "",
+      "status": "",
+      "verified": false
+    }
+  ],
+  "links": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "github.com/SuvroKayal",
+      "url": "https://github.com/SuvroKayal",
+      "slug": "github",
+      "enabled": true
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "",
+      "url": "",
+      "slug": "maildotru",
+      "enabled": false
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "",
+      "url": "",
+      "slug": "linkedin",
+      "enabled": false
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "",
+      "url": "",
+      "slug": "instagram",
+      "enabled": false
+    }
+  ],
+  "display": {
+    "allowSampleDataFallback": false,
+    "showSampleBadge": true,
+    "timezone": "Asia/Kolkata"
+  },
+  "theme": {
+    "name": "Electric Intelligence × Midnight Architect",
+    "dark": {
+      "background": "#080808",
+      "secondaryBackground": "#0B3048",
+      "card": "#080808",
+      "cardEdge": "#243A37",
+      "accent": "#B9F12F",
+      "accentSecondary": "#D9FF36",
+      "text": "#F2F0E9",
+      "textSecondary": "#A5A99A",
+      "faint": "#26332B",
+      "neonCore": "#F2F0E9",
+      "glow": true
+    },
+    "light": {
+      "background": "#0B3048",
+      "secondaryBackground": "#082436",
+      "card": "#0B3048",
+      "cardEdge": "#3F6980",
+      "accent": "#B9F12F",
+      "accentSecondary": "#D9FF36",
+      "text": "#F2F0E9",
+      "textSecondary": "#B8CDD9",
+      "faint": "#1F4F6B",
+      "neonCore": "#D9FF36",
+      "glow": false
+    }
+  },
+  "animation": {
+    "header": { "duration": 7.2, "offAt": 91.7 },
+    "about": { "duration": 6.7, "offAt": 91.8 },
+    "stack": { "duration": 13.0, "offAt": 86.0 },
+    "stats": { "duration": 11.0, "offAt": 84.0 },
+    "languages": { "duration": 12.0, "offAt": 85.0 },
+    "contributions": { "duration": 13.0, "offAt": 78.0 },
+    "projects": { "duration": 10.0, "offAt": 90.0 },
+    "links": { "duration": 10.0, "offAt": 90.0 },
+    "footer": { "duration": 10.0, "offAt": 88.0 }
+  }
+}

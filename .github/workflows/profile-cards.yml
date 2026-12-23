@@ -1,0 +1,66 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    # Run daily at 00:15 UTC
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+      - 'assets/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/profile-cards.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  render-cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies from lockfile
+        run: npm ci
+
+      - name: Fetch GitHub profile data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node profile/fetch.mjs
+
+      - name: Render SVG profile cards and README
+        run: node profile/render.mjs
+
+      - name: Validate generated SVGs
+        run: node profile/validate.mjs
+
+      - name: Commit generated changes
+        run: |
+          if [ -n "$(git status --porcelain -- profile/cards README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add profile/cards README.md
+            git commit -m "chore: refresh animated profile cards [skip ci]"
+            git push
+          else
+            echo "No card changes to commit."
+          fi

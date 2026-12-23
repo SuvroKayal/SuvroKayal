@@ -10,14 +10,6 @@
     "line": "Thanks for stopping by.",
     "refreshNote": "It refreshes every day."
   },
-  "portrait": {
-    "path": "assets/portrait.png",
-    "fallbackPath": "profile/portrait.png",
-    "traceWidth": 360,
-    "featureThreshold": 0.36,
-    "lipDeltaThreshold": 0.30,
-    "drawDurationSec": 4.0
-  },
   "about": {
     "heading": "ABOUT ME",
     "paragraphs": [
@@ -203,14 +195,16 @@
     }
   },
   "animation": {
-    "header": { "duration": 7.2, "offAt": 91.7 },
-    "about": { "duration": 6.7, "offAt": 91.8 },
-    "stack": { "duration": 13.0, "offAt": 86.0 },
-    "stats": { "duration": 11.0, "offAt": 84.0 },
-    "languages": { "duration": 12.0, "offAt": 85.0 },
-    "contributions": { "duration": 13.0, "offAt": 78.0 },
-    "projects": { "duration": 10.0, "offAt": 90.0 },
-    "links": { "duration": 10.0, "offAt": 90.0 },
-    "footer": { "duration": 10.0, "offAt": 88.0 }
+    "header": { "duration": 18.0, "offAt": 92.0 },
+    "about": { "duration": 17.0, "offAt": 92.0 },
+    "stack": { "duration": 22.0, "offAt": 92.5 },
+    "stats": { "duration": 18.0, "offAt": 91.5 },
+    "languages": { "duration": 19.0, "offAt": 92.0 },
+    "contributions": { "duration": 20.0, "offAt": 91.0 },
+    "exploring": { "duration": 16.0, "offAt": 92.0 },
+    "beyond": { "duration": 16.5, "offAt": 92.0 },
+    "projects": { "duration": 16.0, "offAt": 92.0 },
+    "links": { "duration": 17.0, "offAt": 92.0 },
+    "footer": { "duration": 18.0, "offAt": 92.0 }
   }
 }

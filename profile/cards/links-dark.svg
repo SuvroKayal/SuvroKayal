@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 86" width="300" height="86" role="img" aria-label="GitHub — github.com/SuvroKayal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" width="320" height="96" role="img" aria-label="GitHub — github.com/SuvroKayal">
   <title>GitHub — github.com/SuvroKayal</title>
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-        <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#26332B" stroke-width="0.6" opacity="0.45"/>
-      </pattern>
-    <filter id="neon-glow" filterUnits="userSpaceOnUse" x="0" y="0" width="300" height="86">
-      <feGaussianBlur in="SourceGraphic" stdDeviation="3.4" result="blur"/>
+    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#26332B" stroke-width="0.6" opacity="0.42"/>
+  </pattern>
+    <filter id="neon-glow" filterUnits="userSpaceOnUse" x="0" y="0" width="320" height="96">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="blur"/>
@@ -21,27 +21,27 @@
     .tube { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1 1; }
     
 @keyframes lnk_box {
-  0%, 5.90% { stroke-dashoffset: 1; opacity: 0; }
-  6.00% { stroke-dashoffset: 1; opacity: 1; }
-  36.00%, 90.00% { stroke-dashoffset: 0; opacity: 1; }
-  95.00%, 100% { stroke-dashoffset: 1; opacity: 0; }
+  0%, 1.85% { stroke-dashoffset: 1; opacity: 0; }
+  2.00% { stroke-dashoffset: 1; opacity: 1; }
+  12.00%, 92.00% { stroke-dashoffset: 0; opacity: 1; }
+  99.60%, 100% { stroke-dashoffset: 1; opacity: 0; }
 }
 
 @keyframes lnk_ico {
-  0%, 17.90% { stroke-dashoffset: 1; opacity: 0; }
-  18.00% { stroke-dashoffset: 1; opacity: 1; }
-  52.00%, 90.00% { stroke-dashoffset: 0; opacity: 1; }
-  95.00%, 100% { stroke-dashoffset: 1; opacity: 0; }
+  0%, 5.85% { stroke-dashoffset: 1; opacity: 0; }
+  6.00% { stroke-dashoffset: 1; opacity: 1; }
+  15.00%, 92.00% { stroke-dashoffset: 0; opacity: 1; }
+  99.60%, 100% { stroke-dashoffset: 1; opacity: 0; }
 }
 
 @keyframes lnk_txt {
-  0%, 28.00% { opacity: 0; }
-  48.00%, 90.00% { opacity: 1; }
-  95.00%, 100% { opacity: 0; }
+  0%, 8.00% { opacity: 0; }
+  16.00%, 92.00% { opacity: 1; }
+  99.60%, 100% { opacity: 0; }
 }
-.lnk_box { animation: lnk_box 10s ease-in-out infinite; }
-.lnk_ico { animation: lnk_ico 10s ease-in-out infinite; }
-.lnk_txt { animation: lnk_txt 10s ease-out infinite; }
+.lnk_box { animation: lnk_box 17s ease-in-out infinite; }
+.lnk_ico { animation: lnk_ico 17s ease-in-out infinite; }
+.lnk_txt { animation: lnk_txt 17s ease-out infinite; }
     @media (prefers-reduced-motion: reduce) {
       * {
         animation: none !important;
@@ -56,15 +56,15 @@
       }
     }
   </style>
-  <rect x="0.75" y="0.75" width="298.5" height="84.5" rx="12" fill="#080808" stroke="#243A37" stroke-width="1.5"/>
-  <rect x="1.5" y="1.5" width="297" height="83" rx="11" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="318.5" height="94.5" rx="12" fill="#080808" stroke="#243A37" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="317" height="93" rx="11" fill="url(#grid)"/>
   <!-- Corner architectural ticks -->
   <path d="M 16 12 H 26 M 12 16 V 26" stroke="#243A37" stroke-width="1.2" fill="none"/>
-  <path d="M 284 12 H 274 M 288 16 V 26" stroke="#243A37" stroke-width="1.2" fill="none"/>
-  <path d="M 16 74 H 26 M 12 70 V 60" stroke="#243A37" stroke-width="1.2" fill="none"/>
-  <path d="M 284 74 H 274 M 288 70 V 60" stroke="#243A37" stroke-width="1.2" fill="none"/>
+  <path d="M 304 12 H 294 M 308 16 V 26" stroke="#243A37" stroke-width="1.2" fill="none"/>
+  <path d="M 16 84 H 26 M 12 80 V 70" stroke="#243A37" stroke-width="1.2" fill="none"/>
+  <path d="M 304 84 H 294 M 308 80 V 70" stroke="#243A37" stroke-width="1.2" fill="none"/>
   <g></g>
-  <g filter="url(#neon-glow)"><rect class="tube lnk_box" pathLength="1" x="6" y="6" width="288" height="74" rx="12" stroke="#B9F12F" stroke-width="2"/>
-<g transform="translate(26, 25) scale(1.5)"><path class="tube lnk_ico" pathLength="1" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" stroke="#F2F0E9" stroke-width="1.35"/></g></g>
-  <g><g class="static-reveal lnk_txt"><text x="78" y="39" fill="#B9F12F" font-size="14" font-weight="700" letter-spacing="0.06em">GITHUB</text><text x="78" y="59" fill="#F2F0E9" font-size="12">github.com/SuvroKayal</text></g></g>
+  <g filter="url(#neon-glow)"><rect class="tube lnk_box" pathLength="1" x="6" y="6" width="308" height="84" rx="12" stroke="#B9F12F" stroke-width="2.2"/>
+<g transform="translate(26, 28) scale(1.65)"><path class="tube lnk_ico" pathLength="1" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" stroke="#F2F0E9" stroke-width="1.35"/></g></g>
+  <g><g class="static-reveal lnk_txt"><text x="82" y="42" fill="#B9F12F" font-size="18" font-weight="700" letter-spacing="0.06em">GITHUB</text><text x="82" y="67" fill="#F2F0E9" font-size="14.5">github.com/SuvroKayal</text></g></g>
 </svg>

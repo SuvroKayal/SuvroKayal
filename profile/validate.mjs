@@ -8,17 +8,17 @@ const CARDS_DIR = path.join(__dirname, 'cards');
 const README_PATH = path.join(ROOT_DIR, 'README.md');
 
 const EXPECTED_DIMENSIONS = {
-  header: { w: 1280, h: 440 },
+  header: { w: 1280, h: 420 },
   about: { w: 1280 },
-  stack: { w: 1280, h: 356 },
-  stats: { w: 630, h: 320 },
-  languages: { w: 630, h: 320 },
-  contributions: { w: 1280, h: 300 },
-  exploring: { w: 1280, h: 236 },
-  beyond: { w: 1280, h: 236 },
+  stack: { w: 1280, h: 396 },
+  stats: { w: 630, h: 356 },
+  languages: { w: 630, h: 356 },
+  contributions: { w: 1280, h: 336 },
+  exploring: { w: 1280, h: 324 },
+  beyond: { w: 1280, h: 324 },
   projects: { w: 1280 },
-  links: { w: 300, h: 86 },
-  footer: { w: 1280, h: 148 }
+  links: { w: 320, h: 96 },
+  footer: { w: 1280, h: 172 }
 };
 
 async function main() {
@@ -55,6 +55,12 @@ async function main() {
     }
     if (!content.includes('data:font/woff2;base64,')) {
       errors.push(`${file}: missing embedded base64 WOFF2 font subset.`);
+    }
+    if (/portrait\.(png|jpg|jpeg)/i.test(content)) {
+      errors.push(`${file}: contains forbidden portrait reference.`);
+    }
+    if (content.includes('SAMPLE DATA')) {
+      errors.push(`${file}: contains forbidden SAMPLE DATA badge.`);
     }
     if (!content.includes('@keyframes')) {
       errors.push(`${file}: missing CSS @keyframes animation.`);
